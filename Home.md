@@ -11,7 +11,12 @@ The script in the notebook (only for exploration and test purposes) is able to
  * Deduce the 2 diagonal points (left up and right bottom) defining the corresponding BBox for openCV
  * Display the Bbox
 
-**Goal : Prepar labeled data for the CNN**
+**Goal -> Prepare labeled data for the CNN**
  * Do all the above for all mask/label images in data/ref
- * Save the 2 BBox points of each image in data/ref inside csv file: data/labels.csv containing all the 
+ * Using pandas, save the 2 BBox points of each image in data/ref inside csv file: data/labels.csv 
+
+_What this means :_ 
+* Input directory of CNN : 'data/img'
+* Labels corresponding to the Inputs : 'data/Labels.csv'
+
 
