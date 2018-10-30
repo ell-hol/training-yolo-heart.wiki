@@ -14,9 +14,8 @@ The script in the notebook (only for exploration and test purposes) is able to
 **Goal -> Prepare labeled data for the CNN**
  * Do all the above for all mask/label images in data/ref
  * Using pandas, save the 2 BBox points of each image in data/ref inside csv file: data/labels.csv 
-
-_What this means :_ 
-* Input directory of CNN : 'data/img'
-* Labels corresponding to the Inputs : 'data/Labels.csv'
+  _What this means :_ 
+  * Input directory of CNN : 'data/img'
+  * Labels corresponding to the Inputs : 'data/Labels.csv'
 
 
