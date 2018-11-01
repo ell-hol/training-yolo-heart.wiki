@@ -2,7 +2,7 @@
 
 [[https://github.com/ell-hol/training-yolo-heart/blob/master/Results/006.png]]
 
-[Labels/Masks:](https://github.com/ell-hol/training-yolo-heart/blob/master/Results/005.png)
+[Corresponding labels/masks:](https://github.com/ell-hol/training-yolo-heart/blob/master/Results/005.png)
 
 [[https://github.com/ell-hol/training-yolo-heart/blob/master/Results/005.png]]
 
