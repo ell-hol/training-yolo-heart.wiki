@@ -1,6 +1,6 @@
 Welcome to the training-yolo-heart wiki!
 
-_Current Results for one image fron data/ref_
+_Current Results for one image from data/ref_
 
 
 **Achieved for now:**
@@ -18,4 +18,21 @@ The script in the notebook (only for exploration and test purposes) is able to
     * Input directory of CNN : 'data/img' ;
     * Labels corresponding to the Inputs : 'data/Labels_bbox.csv' ;
 
+***
+**TODO:**
+ * Load and augment the dataset with rotations, translations and noise (use imageaug library ?)
+ * Load and separate the dataset into train(90%)/test(5%)/dev(5%)
+ * Train YOLO on the png images with X being the images in data/img and Y being labels_bbox.csv
+ * Save all training history in csv format
+ * Save the trained (up to a certain point) weights in h5 format
+ * Test the inference of the trained YOLO model on test/dev dataset
 
+**Goal:**
+ * Successfully detect and locate left ventricle with a BBox on video stream of a beating heart
+ * BBox should be able to resize itself as the heart beats and not blink to the naked eye
+ 
+**Ideas for the future maybe?**  
+ * Fully segment the left ventricle from live/video stream of heart
+ ->Inference of blood volume and flow (heart pressure maybe?)
+
+***
