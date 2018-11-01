@@ -16,13 +16,13 @@ The script in the notebook (only for exploration and test purposes) is able to
 ***
   _What this means :_ 
     * Input directory of CNN : 'data/img' ;
-    * Labels corresponding to the Inputs : 'data/Labels_bbox.csv' ;
+    * Labels corresponding to the Inputs : [data/Labels_bbox.csv](https://github.com/ell-hol/training-yolo-heart/blob/master/data/labels_bbox.csv) ;
 
 ***
 **TODO:**
  * Load and augment the dataset with rotations, translations and noise (use imageaug library ?)
  * Load and separate the dataset into train(90%)/test(5%)/dev(5%)
- * Train YOLO on the png images with X being the images in data/img and Y being labels_bbox.csv
+ * Train YOLO on the png images with X being the images in data/img and Y being [data/Labels_bbox.csv](https://github.com/ell-hol/training-yolo-heart/blob/master/data/labels_bbox.csv)
  * Save all training history in csv format
  * Save the trained (up to a certain point) weights in h5 format
  * Test the inference of the trained YOLO model on test/dev dataset
