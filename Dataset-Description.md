@@ -1,8 +1,10 @@
-Images:
-![](https://github.com/ell-hol/training-yolo-heart/tree/master/Results/006.png)
+[Images](https://github.com/ell-hol/training-yolo-heart/tree/master/Results/006.png)
 
-Labels/Masks:
-![](https://github.com/ell-hol/training-yolo-heart/tree/master/Results/005.png)
+[[https://github.com/ell-hol/training-yolo-heart/tree/master/Results/006.png]]
+
+[Labels/Masks:](https://github.com/ell-hol/training-yolo-heart/blob/master/Results/005.png)
+
+[[https://github.com/ell-hol/training-yolo-heart/tree/master/Results/005.png]]
 
 **Files description**
 * 'data/img' contains scans of the heart without any labeling
